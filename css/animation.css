@@ -1,0 +1,30 @@
+/* FADE ANIMATION CSS */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* class ini akan ditambahkan via JS saat scroll */
+.fade-left.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* delay masing-masing ikon */
+.footer-social-icons a:nth-child(1) { transition-delay: 0.1s; }
+.footer-social-icons a:nth-child(2) { transition-delay: 0.3s; }
+.footer-social-icons a:nth-child(3) { transition-delay: 0.5s; }
+.footer-social-icons a:nth-child(4) { transition-delay: 0.7s; }
+.footer-social-icons a:nth-child(5) { transition-delay: 0.9s; }

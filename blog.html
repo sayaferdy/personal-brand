@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Publik - Rahmawati Poetry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <h1 class="logo">Rahmawati Poetry</h1>
+                <nav id="navLinks" class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="blog.html">Blog</a>
+                </nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BLOG SECTION -->
+    <section class="blog-section">
+        <div class="container blog-layout">
+            <aside class="sidebar">
+                <div class="search-box fade-left">
+                    <input type="text" id="searchInput" placeholder="Cari artikel...">
+                </div>
+                <div class="kategori-box fade">
+                    <h3>Kategori</h3>
+                    <ul>
+                        <li><a href="#" data-cat="musik">Musik</a></li>
+                        <li><a href="#" data-cat="proses">Proses Kreatif</a></li>
+                        <li><a href="#" data-cat="kehidupan">Kehidupan</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <div class="blog-main">
+                <h2 class="blog-title fade-left">Blog</h2>
+                <div class="blog-grid fade" id="blogList"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3>Rahmawati Poetry</h3>
+                <p>Mengabadikan kata, merangkai rasa.</p>
+            </div>
+            <div class="footer-menu">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-info">
+                <h4>Informasi</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    <li><i class="fas fa-phone"></i> +62 812-3456-7890</li>
+                    <li><i class="fas fa-envelope"></i> rahmawati@example.com</li>
+                </ul>
+            </div>
+            <div class="footer-sosmed">
+                <h4>Follow Me</h4>
+                <div class="footer-social-icons">
+                    <a href="#" class="fade-left"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="fade-left"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="fade-left"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="fade-left"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="fade-left"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Rahmawati Poetry. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/fade.js"></script>
+    <script src="js/blog.js"></script>
+    <script src="js/navbar.js"></script>
+</body>
+</html>
